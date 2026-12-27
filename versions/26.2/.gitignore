@@ -1,0 +1,11 @@
+.gradle/
+.buildcache/
+.qa-only/
+build/
+run/
+out/
+*.log
+.idea/
+*.iml
+.toolchains/
+.portable/

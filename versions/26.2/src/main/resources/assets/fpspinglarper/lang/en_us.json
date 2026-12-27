@@ -1,0 +1,11 @@
+{
+  "fpspinglarper.title": "FpsPingLarper",
+  "fpspinglarper.category": "HUD",
+  "fpspinglarper.notice": "Cosmetic simulation for standard client counters. Actual FPS, connection, server and other players are unchanged. Turn simulation off for diagnostics.",
+  "fpspinglarper.enabled": "Enable simulation",
+  "fpspinglarper.multiplier": "FPS multiplier (1–1000)",
+  "fpspinglarper.subtraction": "Subtract from ping (ms)",
+  "fpspinglarper.right": "Align to top right",
+  "fpspinglarper.background": "HUD background",
+  "fpspinglarper.showhud": "Show extra HUD"
+}

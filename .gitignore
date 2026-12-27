@@ -1,0 +1,16 @@
+# Build output and local developer state
+.gradle/
+build/
+out/
+run/
+.idea/
+.vscode/
+*.iml
+*.log
+.toolchains/
+.portable/
+.buildcache/
+.qa/
+.qa-only/
+__pycache__/
+config/

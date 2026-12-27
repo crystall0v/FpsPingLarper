@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.fpspinglarper.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ClientFpsMixin",
+    "LocalLatencyMixin",
+    "VanillaFpsAccess",
+    "OriginalPerformanceSampleMixin",
+    "OriginalProfilerSampleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
